@@ -221,3 +221,51 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# DocuMind AI - Frontend (React + TypeScript)
+# ==========================================
+
+# Node.js dependencies
+node_modules/
+
+# Frontend build outputs
+frontend/dist/
+frontend/build/
+
+# Frontend cache
+frontend/.vite/
+*.tsbuildinfo
+
+# Local environment variables and secrets
+.env.*
+!.env.example
+!.env.*.example
+
+# ==========================================
+# DocuMind AI - Backend (FastAPI + AI)
+# ==========================================
+
+# Local PDF uploads and extracted documents
+backend/uploads/
+backend/storage/
+backend/temp/
+
+# Local vector database
+backend/chroma_db/
+backend/chroma/
+
+# Local database and model artifacts
+*.sqlite
+*.sqlite3
+*.db
+*.pkl
+*.joblib
+
+# ==========================================
+# Operating System
+# ==========================================
+
+.DS_Store
+Thumbs.db
+
